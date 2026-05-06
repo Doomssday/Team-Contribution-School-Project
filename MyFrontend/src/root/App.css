@@ -1,0 +1,14 @@
+.footerfix{
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Make the main page area grow to fill available space and center content */
+.page-content{
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+}
